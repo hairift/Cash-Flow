@@ -1,0 +1,21 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["jest", "node"],
+    "paths": {
+      "@domain/*": ["./src/domain/*"],
+      "@aplikasi/*": ["./src/aplikasi/*"],
+      "@infrastruktur/*": ["./src/infrastruktur/*"],
+      "@presentasi/*": ["./src/presentasi/*"]
+    }
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "__tests__/**/*.ts",
+    "__tests__/**/*.tsx",
+    "App.tsx",
+    "index.ts"
+  ]
+}

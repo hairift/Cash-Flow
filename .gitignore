@@ -1,0 +1,40 @@
+# Dependensi & Artefak Build Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+.env
+.env.*
+!.env.example
+
+# Android Build & Signing Lokal
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/app/*.jks
+android/app/*.keystore
+android/keystore.properties
+*.apk
+*.aab
+
+# iOS Build
+ios/build/
+ios/Pods/
+
+# Pengujian & Cakupan
+coverage/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

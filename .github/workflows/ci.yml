@@ -1,0 +1,30 @@
+name: CI KasTera
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verifikasi-kode-dan-tes:
+    name: Pemeriksaan Tipe & Pengujian Otomatis
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode repository
+        uses: actions/checkout@v4
+
+      - name: Siapkan Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Pasang dependensi
+        run: npm ci
+
+      - name: Pemeriksaan tipe TypeScript
+        run: npx tsc --noEmit
+
+      - name: Jalankan pengujian unit dan integrasi
+        run: npm test -- --ci --coverage

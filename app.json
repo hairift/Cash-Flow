@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "KasTera",
+    "slug": "cash-flow",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "kastera",
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F5EF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "id.kastera.cashflow"
+    },
+    "android": {
+      "package": "id.kastera.cashflow",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#F7F5EF"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.CAMERA"
+      ],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
+      ],
+      "predictiveBackGestureEnabled": true
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7F5EF",
+          "image": "./assets/images/icon.png",
+          "imageWidth": 168,
+          "dark": {
+            "backgroundColor": "#111816",
+            "image": "./assets/images/icon.png"
+          }
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Izinkan KasTera mengakses galeri untuk melampirkan foto bukti transaksi.",
+          "cameraPermission": "Izinkan KasTera menggunakan kamera untuk memotret struk atau bukti transaksi."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#145340"
+        }
+      ],
+      "expo-sharing"
+    ]
+  }
+}
